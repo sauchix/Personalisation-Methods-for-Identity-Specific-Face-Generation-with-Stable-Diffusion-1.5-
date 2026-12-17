@@ -1,6 +1,6 @@
 ## IdentitySpecificDiffusion
 
-(figure1.png)
+!(figure1.png)
 
 ## Link to Report PDF
 
