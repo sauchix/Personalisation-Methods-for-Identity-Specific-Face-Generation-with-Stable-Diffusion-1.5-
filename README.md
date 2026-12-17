@@ -28,8 +28,8 @@ cross-method trade-off between identity preservation and prompt
 adherence, with accessory and scene prompts producing higher
 CLIP-T but lower FRS across all methods.
 
-(table1.png)
+![table1](table1.png)
 
-(figure2.png)
+![figure2](figure2.png)
 
-(figure3.png)
+![figure3](figure3.png)
