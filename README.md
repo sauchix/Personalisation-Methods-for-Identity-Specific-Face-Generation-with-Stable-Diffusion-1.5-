@@ -2,7 +2,7 @@
 
 ## Link to Report PDF
 
-[Personalisation_Methods_for_Identity_Specific_Face_Generation_with_Stable_Diffusion_1_5_Report.pdf (PDF)](A%20Comparative%20Evaluation%20of%20Personalisation%20Methods%20for%20Identity%20Specific%20Face%20Generation%20with%20Stable%20Diffusion%201%205%20Report.pdf)
+[Personalisation_Methods_for_Identity_Specific_Face_Generation_with_Stable_Diffusion_1_5_Report.pdf (PDF)](A_Comparative_Evaluation_of_Personalisation_Methods_for_Identity_Specific_Face_Generation_with_Stable_Diffusion_1_5_Report.pdf)
 
 ## Abstract
 
