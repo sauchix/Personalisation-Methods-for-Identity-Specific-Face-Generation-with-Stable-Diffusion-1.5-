@@ -1,5 +1,7 @@
 ## IdentitySpecificDiffusion
 
+(figure1.png)
+
 ## Link to Report PDF
 
 [Personalisation_Methods_for_Identity_Specific_Face_Generation_with_Stable_Diffusion_1_5_Report.pdf (PDF)](A_Comparative_Evaluation_of_Personalisation_Methods_for_Identity_Specific_Face_Generation_with_Stable_Diffusion_1_5_Report.pdf)
@@ -25,3 +27,9 @@ plexity of a human face. Per-prompt analysis reveals a consistent
 cross-method trade-off between identity preservation and prompt
 adherence, with accessory and scene prompts producing higher
 CLIP-T but lower FRS across all methods.
+
+(table1.png)
+
+(figure2.png)
+
+(figure3.png)
