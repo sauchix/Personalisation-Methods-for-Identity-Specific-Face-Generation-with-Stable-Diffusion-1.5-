@@ -1,6 +1,6 @@
 ## IdentitySpecificDiffusion
 
-!(figure1.png)
+![Qualitative comparison. Rows: three reference identities. Columns, grouped by method: LoRA, DoRA, DreamBooth, Textual Inversion.](figure1.png)
 
 ## Link to Report PDF
 
